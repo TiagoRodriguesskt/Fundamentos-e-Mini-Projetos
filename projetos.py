@@ -109,11 +109,9 @@ for i in range(tamanho_senha):
 
 print(''.join(senha_gerada))
 
-
+#fazendo teste!
 
 # PROJETO 6 - CONVERSOR DE MOEDAS;
-
-
 # PROJETO 7 - LISTA DE TAREFAS;
 # PROJETO 8 - CONTADOR DE PALAVRAS;
 # PROJETO 9 - JOGO DA VELHA;
